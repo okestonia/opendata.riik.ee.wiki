@@ -1,5 +1,6 @@
 ### Principles:
 * All non-grooming pull requests that involve the addition, modification, or removal of datasets are validated with the data provider. This validation occurs via our contact list. 
+* Pull requests that do not go through the grooming process, are approved by owner of opendata.riik.ee 
 
 ### Process:
 * Make a pull request
