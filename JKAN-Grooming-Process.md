@@ -1,6 +1,5 @@
 ### Principles:
 * If the data provider does not want the data hosted, we will not put it on the portal. 
-* 
 
 ### Process:
 * Every person is able to open an issue in this (okestonia/jkan) repository, and any person is able to submit a fix to said issue.
